@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "avalanchemod",
+  "version": "${version}",
+  "name": "Avalanche Physics",
+  "description": "Unleash devastating avalanches! Fire the Engine Breaker at any terrain to trigger realistic physics-based collapse. Watch as blocks cascade down with material-specific physics - stone bounces differently than dirt, ice slides, and slime blocks bounce high!",
+  "authors": ["Orca"],
+  "contact": {
+    "homepage": "https://discord.gg/ysVxjmAs"
+  },
+  "license": "MIT",
+  "icon": "assets/avalanchemod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.avalanche.mod.AvalancheMod"],
+    "client": ["com.avalanche.mod.client.AvalancheModClient"]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
